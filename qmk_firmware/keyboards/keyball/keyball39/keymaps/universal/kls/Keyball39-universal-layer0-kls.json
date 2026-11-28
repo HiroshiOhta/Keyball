@@ -1,0 +1,709 @@
+{
+  "name": "Keyball39",
+  "layerCount": 1,
+  "legendFont": "M PLUS 2",
+  "keys": [
+    {
+      "id": "1",
+      "x": 0,
+      "y": 0.3,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "Q"
+      },
+      "matrix": {
+        "row": 0,
+        "col": 0
+      },
+      "keycodes": {
+        "0": "KC_Q"
+      }
+    },
+    {
+      "id": "2",
+      "x": 1,
+      "y": 0.1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "W"
+      },
+      "matrix": {
+        "row": 0,
+        "col": 1
+      },
+      "keycodes": {
+        "0": "KC_W"
+      }
+    },
+    {
+      "id": "3",
+      "x": 2,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "E"
+      },
+      "matrix": {
+        "row": 0,
+        "col": 2
+      },
+      "keycodes": {
+        "0": "KC_E"
+      }
+    },
+    {
+      "id": "4",
+      "x": 3,
+      "y": 0.1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "R"
+      },
+      "matrix": {
+        "row": 0,
+        "col": 3
+      },
+      "keycodes": {
+        "0": "KC_R"
+      }
+    },
+    {
+      "id": "5",
+      "x": 4,
+      "y": 0.2,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "T"
+      },
+      "matrix": {
+        "row": 0,
+        "col": 4
+      },
+      "keycodes": {
+        "0": "KC_T"
+      }
+    },
+    {
+      "id": "6",
+      "x": 8.75,
+      "y": 0.2,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "Y"
+      },
+      "matrix": {
+        "row": 4,
+        "col": 0
+      },
+      "keycodes": {
+        "0": "KC_Y"
+      }
+    },
+    {
+      "id": "7",
+      "x": 9.75,
+      "y": 0.1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "U"
+      },
+      "matrix": {
+        "row": 4,
+        "col": 1
+      },
+      "keycodes": {
+        "0": "KC_U"
+      }
+    },
+    {
+      "id": "8",
+      "x": 10.75,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "I"
+      },
+      "matrix": {
+        "row": 4,
+        "col": 2
+      },
+      "keycodes": {
+        "0": "KC_I"
+      }
+    },
+    {
+      "id": "9",
+      "x": 11.75,
+      "y": 0.1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "O"
+      },
+      "matrix": {
+        "row": 4,
+        "col": 3
+      },
+      "keycodes": {
+        "0": "KC_O"
+      }
+    },
+    {
+      "id": "10",
+      "x": 12.75,
+      "y": 0.3,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "P"
+      },
+      "matrix": {
+        "row": 4,
+        "col": 4
+      },
+      "keycodes": {
+        "0": "KC_P"
+      }
+    },
+    {
+      "id": "11",
+      "x": 0,
+      "y": 1.3,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "A",
+        "bottomRight": "[GUI]"
+      },
+      "matrix": {
+        "row": 1,
+        "col": 0
+      },
+      "keycodes": {
+        "0": "MT(MOD_LGUI, KC_A)"
+      }
+    },
+    {
+      "id": "12",
+      "x": 1,
+      "y": 1.1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "S",
+        "bottomRight": "[Alt]"
+      },
+      "matrix": {
+        "row": 1,
+        "col": 1
+      },
+      "keycodes": {
+        "0": "MT(MOD_LALT, KC_S)"
+      }
+    },
+    {
+      "id": "13",
+      "x": 2,
+      "y": 1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "D",
+        "center": "_",
+        "bottomRight": "[Ctl]"
+      },
+      "matrix": {
+        "row": 1,
+        "col": 2
+      },
+      "keycodes": {
+        "0": "TD(TD_D_UNDERSCORE)"
+      }
+    },
+    {
+      "id": "14",
+      "x": 3,
+      "y": 1.1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "F",
+        "center": "F2",
+        "bottomRight": "[Sft]"
+      },
+      "matrix": {
+        "row": 1,
+        "col": 3
+      },
+      "keycodes": {
+        "0": "TD(TD_F_F2)"
+      }
+    },
+    {
+      "id": "15",
+      "x": 4,
+      "y": 1.2,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "G",
+        "center": "End"
+      },
+      "matrix": {
+        "row": 1,
+        "col": 4
+      },
+      "keycodes": {
+        "0": "TD(TD_G_END)"
+      }
+    },
+    {
+      "id": "16",
+      "x": 8.75,
+      "y": 1.2,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "H",
+        "center": "Home"
+      },
+      "matrix": {
+        "row": 5,
+        "col": 0
+      },
+      "keycodes": {
+        "0": "TD(TD_H_HOME)"
+      }
+    },
+    {
+      "id": "17",
+      "x": 9.75,
+      "y": 1.1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "J",
+        "center": "F4",
+        "bottomRight": "[Sft]"
+      },
+      "matrix": {
+        "row": 5,
+        "col": 1
+      },
+      "keycodes": {
+        "0": "TD(TD_J_F4)"
+      }
+    },
+    {
+      "id": "18",
+      "x": 10.75,
+      "y": 1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "K",
+        "center": "-",
+        "bottomRight": "[Ctl]"
+      },
+      "matrix": {
+        "row": 5,
+        "col": 2
+      },
+      "keycodes": {
+        "0": "TD(TD_K_MINUS)"
+      }
+    },
+    {
+      "id": "19",
+      "x": 11.75,
+      "y": 1.1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "L",
+        "bottomRight": "[Alt]"
+      },
+      "matrix": {
+        "row": 5,
+        "col": 3
+      },
+      "keycodes": {
+        "0": "MT(MOD_LALT, KC_L)"
+      }
+    },
+    {
+      "id": "20",
+      "x": 12.75,
+      "y": 1.3,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": ";",
+        "bottomRight": "[GUI]",
+        "topRight": ":"
+      },
+      "matrix": {
+        "row": 5,
+        "col": 4
+      },
+      "keycodes": {
+        "0": "MT(MOD_LGUI, KC_SCLN)"
+      }
+    },
+    {
+      "id": "21",
+      "x": 0,
+      "y": 2.3,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "Z"
+      },
+      "matrix": {
+        "row": 2,
+        "col": 0
+      },
+      "keycodes": {
+        "0": "KC_Z"
+      }
+    },
+    {
+      "id": "22",
+      "x": 1,
+      "y": 2.1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "X"
+      },
+      "matrix": {
+        "row": 2,
+        "col": 1
+      },
+      "keycodes": {
+        "0": "KC_X"
+      }
+    },
+    {
+      "id": "23",
+      "x": 2,
+      "y": 2,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "C"
+      },
+      "matrix": {
+        "row": 2,
+        "col": 2
+      },
+      "keycodes": {
+        "0": "KC_C"
+      }
+    },
+    {
+      "id": "24",
+      "x": 3,
+      "y": 2.1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "V"
+      },
+      "matrix": {
+        "row": 2,
+        "col": 3
+      },
+      "keycodes": {
+        "0": "KC_V"
+      }
+    },
+    {
+      "id": "25",
+      "x": 4,
+      "y": 2.2,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "B"
+      },
+      "matrix": {
+        "row": 2,
+        "col": 4
+      },
+      "keycodes": {
+        "0": "KC_B"
+      }
+    },
+    {
+      "id": "26",
+      "x": 8.75,
+      "y": 2.2,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "N"
+      },
+      "matrix": {
+        "row": 6,
+        "col": 0
+      },
+      "keycodes": {
+        "0": "KC_N"
+      }
+    },
+    {
+      "id": "27",
+      "x": 9.75,
+      "y": 2.1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "M"
+      },
+      "matrix": {
+        "row": 6,
+        "col": 1
+      },
+      "keycodes": {
+        "0": "KC_M"
+      }
+    },
+    {
+      "id": "28",
+      "x": 10.75,
+      "y": 2,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": ",",
+        "topRight": "<"
+      },
+      "matrix": {
+        "row": 6,
+        "col": 2
+      },
+      "keycodes": {
+        "0": "KC_COMM"
+      }
+    },
+    {
+      "id": "29",
+      "x": 11.75,
+      "y": 2.1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": ".",
+        "topRight": ">"
+      },
+      "matrix": {
+        "row": 6,
+        "col": 3
+      },
+      "keycodes": {
+        "0": "KC_DOT"
+      }
+    },
+    {
+      "id": "30",
+      "x": 12.75,
+      "y": 2.3,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "/",
+        "topRight": "?"
+      },
+      "matrix": {
+        "row": 6,
+        "col": 4
+      },
+      "keycodes": {
+        "0": "KC_SLSH"
+      }
+    },
+    {
+      "id": "31",
+      "x": 0,
+      "y": 3.3,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "Tab",
+        "center": "Esc"
+      },
+      "matrix": {
+        "row": 3,
+        "col": 0
+      },
+      "keycodes": {
+        "0": "TD(TD_ESC_TAB)"
+      }
+    },
+    {
+      "id": "32",
+      "x": 1,
+      "y": 3.1,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "$",
+        "center": "#"
+      },
+      "matrix": {
+        "row": 3,
+        "col": 1
+      },
+      "keycodes": {
+        "0": "TD(TD_DOLLAR_HASH)"
+      }
+    },
+    {
+      "id": "33",
+      "x": 2,
+      "y": 3,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "{",
+        "center": "}"
+      },
+      "matrix": {
+        "row": 3,
+        "col": 2
+      },
+      "keycodes": {
+        "0": "TD(TD_OPEN_CLOSE_BRACE)"
+      }
+    },
+    {
+      "id": "34",
+      "x": 3.25,
+      "y": 3.5,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "\"",
+        "center": "'",
+        "bottomRight": "[L2]"
+      },
+      "matrix": {
+        "row": 3,
+        "col": 3
+      },
+      "keycodes": {
+        "0": "TD(TD_DOUBLE_QUOTE_SINGLE_QUOTE)"
+      }
+    },
+    {
+      "id": "35",
+      "x": 4.4,
+      "y": 3.55,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "Del",
+        "center": "~",
+        "bottomRight": "[Del]"
+      },
+      "matrix": {
+        "row": 3,
+        "col": 4
+      },
+      "keycodes": {
+        "0": "TD(TD_DELETE_TILDE_SCROLL)"
+      },
+      "rotation": 3
+    },
+    {
+      "id": "36",
+      "x": 5.6,
+      "y": 3.7,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "Spc",
+        "bottomRight": "[L4]"
+      },
+      "matrix": {
+        "row": 3,
+        "col": 5
+      },
+      "keycodes": {
+        "0": "LT(_NUM, KC_SPC)"
+      },
+      "rotation": 12
+    },
+    {
+      "id": "37",
+      "x": 7,
+      "y": 3.7,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "Ent",
+        "bottomRight": "[L3]"
+      },
+      "matrix": {
+        "row": 7,
+        "col": 0
+      },
+      "keycodes": {
+        "0": "LT(_SYMBOL, KC_ENT)"
+      },
+      "rotation": -12
+    },
+    {
+      "id": "38",
+      "x": 8.2,
+      "y": 3.55,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "BS",
+        "center": "@",
+        "bottomRight": "[BS]"
+      },
+      "matrix": {
+        "row": 7,
+        "col": 1
+      },
+      "keycodes": {
+        "0": "TD(TD_BSPC_AT)"
+      },
+      "rotation": -6
+    },
+    {
+      "id": "39",
+      "x": 12.75,
+      "y": 3.3,
+      "width": 1,
+      "height": 1,
+      "legend": {
+        "topLeft": "\\",
+        "topRight": "|"
+      },
+      "matrix": {
+        "row": 7,
+        "col": 5
+      },
+      "keycodes": {
+        "0": "KC_BSLS"
+      }
+    }
+  ],
+  "metadata": {
+    "author": "HiroshiOhta",
+    "description": "Keyball39 Layer 0 Base visual reference generated from current keymap.c.",
+    "modified": "2026-11-29T00:00:00.000Z"
+  }
+}
